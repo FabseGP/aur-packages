@@ -1,4 +1,4 @@
-FROM docker.io/library/archlinux:base-devel-20261122.0.629543
+FROM docker.io/library/archlinux:base-devel-20261129.0.632636
 
 RUN pacman-key --init
 
